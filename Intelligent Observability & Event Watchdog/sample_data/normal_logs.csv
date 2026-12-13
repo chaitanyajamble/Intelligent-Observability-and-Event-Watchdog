@@ -1,0 +1,668 @@
+timestamp,service,level,message
+2026-12-12T09:00:01Z,authentication-service,WARNING,Retrying request
+2026-12-12T09:00:01Z,payment-service,INFO,Cache hit
+2026-12-12T09:00:01Z,payment-service,INFO,Session refreshed
+2026-12-12T09:00:01Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:00:06Z,authentication-service,INFO,Request completed
+2026-12-12T09:00:06Z,payment-service,INFO,Cache hit
+2026-12-12T09:00:07Z,inventory-service,INFO,Job finished
+2026-12-12T09:00:11Z,inventory-service,INFO,Health check passed
+2026-12-12T09:00:13Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:00:14Z,user-service,INFO,Cache hit
+2026-12-12T09:00:14Z,user-service,WARNING,Connection pool above 80%
+2026-12-12T09:00:18Z,inventory-service,INFO,Cache hit
+2026-12-12T09:00:20Z,payment-service,INFO,Request completed
+2026-12-12T09:00:21Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:00:22Z,user-service,INFO,Request completed
+2026-12-12T09:00:24Z,authentication-service,INFO,Job finished
+2026-12-12T09:00:28Z,user-service,INFO,Request completed
+2026-12-12T09:00:31Z,authentication-service,INFO,Cache hit
+2026-12-12T09:00:31Z,user-service,INFO,Cache hit
+2026-12-12T09:00:35Z,user-service,INFO,Health check passed
+2026-12-12T09:00:37Z,payment-service,INFO,Cache hit
+2026-12-12T09:00:40Z,inventory-service,INFO,Cache hit
+2026-12-12T09:00:41Z,authentication-service,INFO,Health check passed
+2026-12-12T09:00:41Z,payment-service,ERROR,Payment gateway timeout
+2026-12-12T09:00:43Z,user-service,ERROR,Profile update failed
+2026-12-12T09:00:46Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:00:47Z,inventory-service,WARNING,Connection pool above 80%
+2026-12-12T09:00:48Z,user-service,INFO,Job finished
+2026-12-12T09:00:50Z,authentication-service,INFO,Request completed
+2026-12-12T09:00:53Z,authentication-service,CRITICAL,Signing key unavailable
+2026-12-12T09:00:55Z,inventory-service,INFO,Request completed
+2026-12-12T09:00:57Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:00:57Z,inventory-service,CRITICAL,Inventory database unreachable
+2026-12-12T09:00:57Z,payment-service,INFO,Job finished
+2026-12-12T09:01:00Z,inventory-service,WARNING,Retrying request
+2026-12-12T09:01:00Z,user-service,INFO,Cache hit
+2026-12-12T09:01:02Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:01:06Z,payment-service,INFO,Health check passed
+2026-12-12T09:01:10Z,payment-service,INFO,Job finished
+2026-12-12T09:01:10Z,user-service,INFO,Session refreshed
+2026-12-12T09:01:12Z,user-service,INFO,Session refreshed
+2026-12-12T09:01:14Z,user-service,INFO,Request completed
+2026-12-12T09:01:15Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:01:17Z,inventory-service,INFO,Health check passed
+2026-12-12T09:01:24Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:01:25Z,authentication-service,INFO,Job finished
+2026-12-12T09:01:25Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:01:30Z,authentication-service,WARNING,Connection pool above 80%
+2026-12-12T09:01:32Z,authentication-service,INFO,Cache hit
+2026-12-12T09:01:32Z,payment-service,INFO,Cache hit
+2026-12-12T09:01:32Z,user-service,INFO,Cache hit
+2026-12-12T09:01:33Z,payment-service,INFO,Session refreshed
+2026-12-12T09:01:34Z,user-service,WARNING,Connection pool above 80%
+2026-12-12T09:01:35Z,inventory-service,INFO,Job finished
+2026-12-12T09:01:37Z,authentication-service,INFO,Health check passed
+2026-12-12T09:01:38Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:01:42Z,inventory-service,INFO,Cache hit
+2026-12-12T09:01:42Z,payment-service,INFO,Cache hit
+2026-12-12T09:01:46Z,inventory-service,INFO,Job finished
+2026-12-12T09:01:49Z,payment-service,INFO,Session refreshed
+2026-12-12T09:01:49Z,user-service,INFO,Request completed
+2026-12-12T09:01:53Z,payment-service,WARNING,Slow response from dependency
+2026-12-12T09:01:54Z,authentication-service,INFO,Job finished
+2026-12-12T09:01:54Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:01:55Z,user-service,ERROR,Profile update failed
+2026-12-12T09:01:58Z,inventory-service,INFO,Job finished
+2026-12-12T09:01:58Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:02:00Z,user-service,INFO,Request completed
+2026-12-12T09:02:01Z,payment-service,INFO,Cache hit
+2026-12-12T09:02:07Z,user-service,WARNING,Slow response from dependency
+2026-12-12T09:02:10Z,inventory-service,INFO,Health check passed
+2026-12-12T09:02:11Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:02:11Z,payment-service,INFO,Job finished
+2026-12-12T09:02:12Z,authentication-service,INFO,Health check passed
+2026-12-12T09:02:14Z,payment-service,INFO,Request completed
+2026-12-12T09:02:15Z,user-service,INFO,Request completed
+2026-12-12T09:02:17Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:02:17Z,user-service,INFO,Request completed
+2026-12-12T09:02:17Z,user-service,INFO,Request completed
+2026-12-12T09:02:18Z,inventory-service,WARNING,Slow response from dependency
+2026-12-12T09:02:23Z,authentication-service,INFO,Health check passed
+2026-12-12T09:02:26Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:02:29Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:02:31Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:02:32Z,authentication-service,INFO,Cache hit
+2026-12-12T09:02:33Z,inventory-service,INFO,Job finished
+2026-12-12T09:02:35Z,authentication-service,INFO,Job finished
+2026-12-12T09:02:35Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:02:36Z,authentication-service,INFO,Job finished
+2026-12-12T09:02:37Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:02:38Z,payment-service,INFO,Session refreshed
+2026-12-12T09:02:40Z,payment-service,INFO,Job finished
+2026-12-12T09:02:41Z,inventory-service,INFO,Request completed
+2026-12-12T09:02:42Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:02:45Z,inventory-service,INFO,Health check passed
+2026-12-12T09:02:48Z,user-service,INFO,Job finished
+2026-12-12T09:02:48Z,user-service,INFO,Session refreshed
+2026-12-12T09:02:51Z,payment-service,INFO,Session refreshed
+2026-12-12T09:02:51Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:02:55Z,authentication-service,INFO,Job finished
+2026-12-12T09:03:00Z,inventory-service,INFO,Request completed
+2026-12-12T09:03:02Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:03:03Z,user-service,INFO,Health check passed
+2026-12-12T09:03:06Z,authentication-service,INFO,Request completed
+2026-12-12T09:03:08Z,inventory-service,INFO,Request completed
+2026-12-12T09:03:08Z,user-service,WARNING,Retrying request
+2026-12-12T09:03:10Z,payment-service,INFO,Cache hit
+2026-12-12T09:03:12Z,authentication-service,INFO,Cache hit
+2026-12-12T09:03:13Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:03:13Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:03:16Z,authentication-service,INFO,Cache hit
+2026-12-12T09:03:16Z,authentication-service,INFO,Request completed
+2026-12-12T09:03:16Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:03:19Z,user-service,INFO,Request completed
+2026-12-12T09:03:27Z,payment-service,WARNING,Slow response from dependency
+2026-12-12T09:03:27Z,user-service,INFO,Cache hit
+2026-12-12T09:03:28Z,payment-service,INFO,Request completed
+2026-12-12T09:03:32Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:03:32Z,payment-service,INFO,Request completed
+2026-12-12T09:03:34Z,payment-service,ERROR,Payment gateway timeout
+2026-12-12T09:03:35Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:03:36Z,inventory-service,INFO,Request completed
+2026-12-12T09:03:37Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:03:40Z,user-service,INFO,Job finished
+2026-12-12T09:03:42Z,user-service,INFO,Health check passed
+2026-12-12T09:03:43Z,payment-service,INFO,Cache hit
+2026-12-12T09:03:45Z,payment-service,INFO,Health check passed
+2026-12-12T09:03:46Z,authentication-service,WARNING,Retrying request
+2026-12-12T09:03:46Z,payment-service,INFO,Job finished
+2026-12-12T09:03:47Z,user-service,INFO,Job finished
+2026-12-12T09:03:50Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:03:54Z,inventory-service,WARNING,Connection pool above 80%
+2026-12-12T09:03:56Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:03:57Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:04:01Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:04:01Z,payment-service,INFO,Job finished
+2026-12-12T09:04:06Z,authentication-service,INFO,Cache hit
+2026-12-12T09:04:06Z,user-service,INFO,Health check passed
+2026-12-12T09:04:10Z,inventory-service,INFO,Cache hit
+2026-12-12T09:04:10Z,inventory-service,INFO,Job finished
+2026-12-12T09:04:12Z,authentication-service,INFO,Health check passed
+2026-12-12T09:04:13Z,authentication-service,INFO,Health check passed
+2026-12-12T09:04:13Z,inventory-service,INFO,Request completed
+2026-12-12T09:04:17Z,inventory-service,INFO,Request completed
+2026-12-12T09:04:18Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:04:20Z,payment-service,INFO,Health check passed
+2026-12-12T09:04:21Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:04:22Z,authentication-service,INFO,Job finished
+2026-12-12T09:04:22Z,user-service,WARNING,Retrying request
+2026-12-12T09:04:24Z,user-service,INFO,Job finished
+2026-12-12T09:04:25Z,payment-service,INFO,Cache hit
+2026-12-12T09:04:27Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:04:34Z,inventory-service,INFO,Health check passed
+2026-12-12T09:04:35Z,user-service,INFO,Session refreshed
+2026-12-12T09:04:36Z,authentication-service,INFO,Job finished
+2026-12-12T09:04:39Z,payment-service,INFO,Cache hit
+2026-12-12T09:04:43Z,authentication-service,INFO,Job finished
+2026-12-12T09:04:43Z,user-service,INFO,Health check passed
+2026-12-12T09:04:48Z,inventory-service,WARNING,Slow response from dependency
+2026-12-12T09:04:53Z,user-service,INFO,Session refreshed
+2026-12-12T09:04:55Z,payment-service,INFO,Request completed
+2026-12-12T09:04:56Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:04:57Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:04:57Z,payment-service,INFO,Session refreshed
+2026-12-12T09:04:58Z,inventory-service,INFO,Job finished
+2026-12-12T09:04:58Z,user-service,ERROR,Profile update failed
+2026-12-12T09:04:59Z,user-service,INFO,Health check passed
+2026-12-12T09:05:02Z,inventory-service,WARNING,Connection pool above 80%
+2026-12-12T09:05:05Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:05:07Z,inventory-service,INFO,Request completed
+2026-12-12T09:05:07Z,payment-service,INFO,Session refreshed
+2026-12-12T09:05:07Z,user-service,INFO,Request completed
+2026-12-12T09:05:08Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:05:08Z,payment-service,INFO,Job finished
+2026-12-12T09:05:12Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:05:15Z,authentication-service,INFO,Job finished
+2026-12-12T09:05:18Z,user-service,INFO,Job finished
+2026-12-12T09:05:21Z,payment-service,INFO,Request completed
+2026-12-12T09:05:24Z,payment-service,ERROR,Payment gateway timeout
+2026-12-12T09:05:26Z,inventory-service,INFO,Request completed
+2026-12-12T09:05:29Z,user-service,WARNING,Retrying request
+2026-12-12T09:05:31Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:05:34Z,user-service,INFO,Health check passed
+2026-12-12T09:05:36Z,user-service,INFO,Job finished
+2026-12-12T09:05:37Z,payment-service,INFO,Cache hit
+2026-12-12T09:05:38Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:05:39Z,payment-service,INFO,Request completed
+2026-12-12T09:05:45Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:05:49Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:05:50Z,inventory-service,INFO,Job finished
+2026-12-12T09:05:50Z,payment-service,WARNING,Slow response from dependency
+2026-12-12T09:05:52Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:05:53Z,payment-service,INFO,Job finished
+2026-12-12T09:05:55Z,authentication-service,INFO,Job finished
+2026-12-12T09:05:56Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:05:56Z,inventory-service,INFO,Request completed
+2026-12-12T09:05:57Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:05:57Z,user-service,INFO,Request completed
+2026-12-12T09:05:59Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:05:59Z,user-service,INFO,Job finished
+2026-12-12T09:06:00Z,payment-service,INFO,Session refreshed
+2026-12-12T09:06:01Z,payment-service,INFO,Job finished
+2026-12-12T09:06:02Z,payment-service,INFO,Session refreshed
+2026-12-12T09:06:05Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:06:05Z,inventory-service,WARNING,Slow response from dependency
+2026-12-12T09:06:06Z,authentication-service,INFO,Health check passed
+2026-12-12T09:06:07Z,user-service,INFO,Cache hit
+2026-12-12T09:06:10Z,authentication-service,INFO,Health check passed
+2026-12-12T09:06:12Z,inventory-service,INFO,Job finished
+2026-12-12T09:06:13Z,user-service,INFO,Cache hit
+2026-12-12T09:06:15Z,inventory-service,INFO,Cache hit
+2026-12-12T09:06:16Z,user-service,INFO,Session refreshed
+2026-12-12T09:06:17Z,inventory-service,INFO,Job finished
+2026-12-12T09:06:18Z,payment-service,INFO,Request completed
+2026-12-12T09:06:23Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:06:24Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:06:27Z,authentication-service,INFO,Request completed
+2026-12-12T09:06:28Z,inventory-service,CRITICAL,Inventory database unreachable
+2026-12-12T09:06:29Z,user-service,INFO,Cache hit
+2026-12-12T09:06:34Z,authentication-service,CRITICAL,Signing key unavailable
+2026-12-12T09:06:38Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:06:38Z,user-service,INFO,Session refreshed
+2026-12-12T09:06:39Z,user-service,WARNING,Slow response from dependency
+2026-12-12T09:06:46Z,payment-service,WARNING,Slow response from dependency
+2026-12-12T09:06:47Z,authentication-service,INFO,Job finished
+2026-12-12T09:06:48Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:06:49Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:06:50Z,payment-service,INFO,Cache hit
+2026-12-12T09:06:50Z,user-service,INFO,Request completed
+2026-12-12T09:06:51Z,authentication-service,ERROR,Token validation failed
+2026-12-12T09:06:52Z,inventory-service,INFO,Health check passed
+2026-12-12T09:06:54Z,authentication-service,INFO,Cache hit
+2026-12-12T09:06:58Z,authentication-service,INFO,Cache hit
+2026-12-12T09:06:59Z,payment-service,INFO,Session refreshed
+2026-12-12T09:07:01Z,payment-service,INFO,Request completed
+2026-12-12T09:07:04Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:07:04Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:07:06Z,user-service,INFO,Request completed
+2026-12-12T09:07:08Z,inventory-service,WARNING,Retrying request
+2026-12-12T09:07:09Z,user-service,INFO,Request completed
+2026-12-12T09:07:11Z,authentication-service,INFO,Request completed
+2026-12-12T09:07:14Z,payment-service,INFO,Session refreshed
+2026-12-12T09:07:15Z,payment-service,INFO,Health check passed
+2026-12-12T09:07:15Z,payment-service,INFO,Job finished
+2026-12-12T09:07:17Z,payment-service,ERROR,Payment gateway timeout
+2026-12-12T09:07:18Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:07:19Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:07:20Z,authentication-service,INFO,Job finished
+2026-12-12T09:07:20Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:07:25Z,payment-service,INFO,Job finished
+2026-12-12T09:07:32Z,inventory-service,INFO,Health check passed
+2026-12-12T09:07:32Z,user-service,INFO,Request completed
+2026-12-12T09:07:37Z,authentication-service,INFO,Cache hit
+2026-12-12T09:07:38Z,inventory-service,INFO,Health check passed
+2026-12-12T09:07:45Z,inventory-service,INFO,Job finished
+2026-12-12T09:07:49Z,user-service,INFO,Session refreshed
+2026-12-12T09:07:50Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:07:50Z,user-service,WARNING,Retrying request
+2026-12-12T09:07:51Z,payment-service,INFO,Job finished
+2026-12-12T09:07:53Z,inventory-service,INFO,Health check passed
+2026-12-12T09:07:54Z,authentication-service,INFO,Health check passed
+2026-12-12T09:07:54Z,user-service,INFO,Request completed
+2026-12-12T09:07:55Z,user-service,INFO,Job finished
+2026-12-12T09:07:57Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:07:57Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:07:58Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:07:58Z,inventory-service,INFO,Health check passed
+2026-12-12T09:08:00Z,payment-service,INFO,Health check passed
+2026-12-12T09:08:01Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:08:03Z,authentication-service,INFO,Job finished
+2026-12-12T09:08:08Z,user-service,INFO,Cache hit
+2026-12-12T09:08:10Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:08:10Z,payment-service,INFO,Cache hit
+2026-12-12T09:08:11Z,authentication-service,INFO,Health check passed
+2026-12-12T09:08:11Z,user-service,ERROR,Profile update failed
+2026-12-12T09:08:16Z,payment-service,INFO,Job finished
+2026-12-12T09:08:16Z,user-service,INFO,Job finished
+2026-12-12T09:08:17Z,user-service,INFO,Request completed
+2026-12-12T09:08:19Z,authentication-service,INFO,Health check passed
+2026-12-12T09:08:21Z,payment-service,INFO,Cache hit
+2026-12-12T09:08:25Z,payment-service,INFO,Session refreshed
+2026-12-12T09:08:25Z,user-service,INFO,Session refreshed
+2026-12-12T09:08:25Z,user-service,WARNING,Slow response from dependency
+2026-12-12T09:08:27Z,authentication-service,INFO,Job finished
+2026-12-12T09:08:28Z,inventory-service,INFO,Request completed
+2026-12-12T09:08:31Z,payment-service,WARNING,Retrying request
+2026-12-12T09:08:32Z,inventory-service,INFO,Job finished
+2026-12-12T09:08:34Z,authentication-service,INFO,Request completed
+2026-12-12T09:08:36Z,user-service,INFO,Job finished
+2026-12-12T09:08:40Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:08:41Z,inventory-service,INFO,Health check passed
+2026-12-12T09:08:43Z,inventory-service,WARNING,Connection pool above 80%
+2026-12-12T09:08:45Z,authentication-service,WARNING,Connection pool above 80%
+2026-12-12T09:08:50Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:08:53Z,payment-service,INFO,Request completed
+2026-12-12T09:08:53Z,user-service,INFO,Request completed
+2026-12-12T09:08:55Z,authentication-service,ERROR,Token validation failed
+2026-12-12T09:08:57Z,inventory-service,INFO,Request completed
+2026-12-12T09:08:58Z,inventory-service,INFO,Cache hit
+2026-12-12T09:08:59Z,inventory-service,INFO,Health check passed
+2026-12-12T09:09:05Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:09:06Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:09:08Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:09:09Z,user-service,INFO,Job finished
+2026-12-12T09:09:10Z,payment-service,WARNING,Slow response from dependency
+2026-12-12T09:09:11Z,user-service,INFO,Cache hit
+2026-12-12T09:09:13Z,user-service,INFO,Job finished
+2026-12-12T09:09:14Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:09:16Z,inventory-service,INFO,Cache hit
+2026-12-12T09:09:16Z,user-service,INFO,Request completed
+2026-12-12T09:09:17Z,authentication-service,WARNING,Connection pool above 80%
+2026-12-12T09:09:17Z,inventory-service,INFO,Cache hit
+2026-12-12T09:09:19Z,payment-service,INFO,Job finished
+2026-12-12T09:09:19Z,payment-service,INFO,Request completed
+2026-12-12T09:09:23Z,payment-service,INFO,Job finished
+2026-12-12T09:09:27Z,user-service,INFO,Request completed
+2026-12-12T09:09:35Z,authentication-service,INFO,Health check passed
+2026-12-12T09:09:35Z,payment-service,INFO,Health check passed
+2026-12-12T09:09:36Z,user-service,INFO,Job finished
+2026-12-12T09:09:39Z,authentication-service,INFO,Health check passed
+2026-12-12T09:09:40Z,inventory-service,INFO,Cache hit
+2026-12-12T09:09:41Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:09:41Z,authentication-service,INFO,Health check passed
+2026-12-12T09:09:44Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:09:44Z,payment-service,INFO,Request completed
+2026-12-12T09:09:46Z,authentication-service,INFO,Cache hit
+2026-12-12T09:09:46Z,user-service,WARNING,Connection pool above 80%
+2026-12-12T09:09:47Z,inventory-service,INFO,Job finished
+2026-12-12T09:09:48Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:09:51Z,inventory-service,INFO,Request completed
+2026-12-12T09:09:54Z,payment-service,INFO,Session refreshed
+2026-12-12T09:09:58Z,authentication-service,INFO,Cache hit
+2026-12-12T09:09:58Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:09:58Z,inventory-service,WARNING,Slow response from dependency
+2026-12-12T09:10:00Z,payment-service,INFO,Request completed
+2026-12-12T09:10:06Z,inventory-service,WARNING,Slow response from dependency
+2026-12-12T09:10:08Z,authentication-service,INFO,Health check passed
+2026-12-12T09:10:09Z,user-service,INFO,Job finished
+2026-12-12T09:10:12Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:10:12Z,user-service,INFO,Request completed
+2026-12-12T09:10:13Z,authentication-service,ERROR,Token validation failed
+2026-12-12T09:10:13Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:10:15Z,payment-service,INFO,Cache hit
+2026-12-12T09:10:16Z,user-service,ERROR,Profile update failed
+2026-12-12T09:10:17Z,payment-service,INFO,Request completed
+2026-12-12T09:10:17Z,user-service,INFO,Job finished
+2026-12-12T09:10:18Z,inventory-service,INFO,Cache hit
+2026-12-12T09:10:18Z,user-service,INFO,Cache hit
+2026-12-12T09:10:19Z,user-service,INFO,Health check passed
+2026-12-12T09:10:20Z,authentication-service,INFO,Request completed
+2026-12-12T09:10:24Z,inventory-service,INFO,Job finished
+2026-12-12T09:10:24Z,payment-service,INFO,Job finished
+2026-12-12T09:10:28Z,authentication-service,INFO,Cache hit
+2026-12-12T09:10:31Z,authentication-service,WARNING,Retrying request
+2026-12-12T09:10:33Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:10:34Z,user-service,INFO,Request completed
+2026-12-12T09:10:35Z,payment-service,INFO,Cache hit
+2026-12-12T09:10:36Z,inventory-service,INFO,Cache hit
+2026-12-12T09:10:37Z,user-service,WARNING,Retrying request
+2026-12-12T09:10:39Z,authentication-service,INFO,Cache hit
+2026-12-12T09:10:47Z,payment-service,INFO,Job finished
+2026-12-12T09:10:48Z,user-service,ERROR,Profile update failed
+2026-12-12T09:10:51Z,inventory-service,INFO,Cache hit
+2026-12-12T09:10:56Z,inventory-service,INFO,Health check passed
+2026-12-12T09:10:57Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:10:58Z,authentication-service,INFO,Cache hit
+2026-12-12T09:10:58Z,authentication-service,INFO,Job finished
+2026-12-12T09:11:04Z,authentication-service,INFO,Request completed
+2026-12-12T09:11:19Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:11:19Z,payment-service,INFO,Session refreshed
+2026-12-12T09:11:21Z,inventory-service,INFO,Health check passed
+2026-12-12T09:11:21Z,payment-service,INFO,Request completed
+2026-12-12T09:11:23Z,authentication-service,INFO,Job finished
+2026-12-12T09:11:24Z,inventory-service,INFO,Health check passed
+2026-12-12T09:11:25Z,inventory-service,INFO,Job finished
+2026-12-12T09:11:25Z,payment-service,INFO,Session refreshed
+2026-12-12T09:11:26Z,user-service,INFO,Request completed
+2026-12-12T09:11:27Z,authentication-service,WARNING,Connection pool above 80%
+2026-12-12T09:11:27Z,inventory-service,INFO,Job finished
+2026-12-12T09:11:29Z,user-service,INFO,Cache hit
+2026-12-12T09:11:31Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:11:32Z,authentication-service,ERROR,Token validation failed
+2026-12-12T09:11:32Z,authentication-service,INFO,Request completed
+2026-12-12T09:11:33Z,user-service,INFO,Job finished
+2026-12-12T09:11:34Z,payment-service,INFO,Job finished
+2026-12-12T09:11:36Z,authentication-service,INFO,Request completed
+2026-12-12T09:11:36Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:11:37Z,inventory-service,INFO,Cache hit
+2026-12-12T09:11:38Z,user-service,INFO,Cache hit
+2026-12-12T09:11:39Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:11:43Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:11:43Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:11:46Z,payment-service,INFO,Cache hit
+2026-12-12T09:11:47Z,user-service,ERROR,Profile update failed
+2026-12-12T09:11:50Z,payment-service,INFO,Request completed
+2026-12-12T09:11:51Z,authentication-service,INFO,Job finished
+2026-12-12T09:11:53Z,user-service,INFO,Health check passed
+2026-12-12T09:11:55Z,inventory-service,WARNING,Retrying request
+2026-12-12T09:11:59Z,user-service,INFO,Request completed
+2026-12-12T09:11:59Z,user-service,WARNING,Retrying request
+2026-12-12T09:12:01Z,user-service,INFO,Request completed
+2026-12-12T09:12:04Z,inventory-service,INFO,Health check passed
+2026-12-12T09:12:04Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:12:04Z,user-service,INFO,Request completed
+2026-12-12T09:12:09Z,payment-service,INFO,Request completed
+2026-12-12T09:12:10Z,payment-service,INFO,Cache hit
+2026-12-12T09:12:10Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:12:10Z,user-service,INFO,Job finished
+2026-12-12T09:12:11Z,authentication-service,ERROR,Token validation failed
+2026-12-12T09:12:15Z,inventory-service,INFO,Request completed
+2026-12-12T09:12:16Z,payment-service,INFO,Session refreshed
+2026-12-12T09:12:17Z,authentication-service,INFO,Request completed
+2026-12-12T09:12:17Z,inventory-service,INFO,Job finished
+2026-12-12T09:12:21Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:12:25Z,authentication-service,INFO,Health check passed
+2026-12-12T09:12:28Z,user-service,INFO,Job finished
+2026-12-12T09:12:29Z,payment-service,INFO,Job finished
+2026-12-12T09:12:29Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:12:31Z,payment-service,INFO,Session refreshed
+2026-12-12T09:12:32Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:12:32Z,user-service,INFO,Cache hit
+2026-12-12T09:12:40Z,authentication-service,INFO,Job finished
+2026-12-12T09:12:42Z,user-service,INFO,Session refreshed
+2026-12-12T09:12:44Z,inventory-service,WARNING,Connection pool above 80%
+2026-12-12T09:12:45Z,user-service,WARNING,Slow response from dependency
+2026-12-12T09:12:49Z,authentication-service,CRITICAL,Signing key unavailable
+2026-12-12T09:12:49Z,authentication-service,INFO,Request completed
+2026-12-12T09:12:50Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:12:53Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:12:53Z,payment-service,INFO,Request completed
+2026-12-12T09:12:54Z,authentication-service,WARNING,Retrying request
+2026-12-12T09:12:56Z,inventory-service,INFO,Cache hit
+2026-12-12T09:12:58Z,inventory-service,CRITICAL,Inventory database unreachable
+2026-12-12T09:12:59Z,authentication-service,INFO,Cache hit
+2026-12-12T09:13:10Z,user-service,INFO,Cache hit
+2026-12-12T09:13:14Z,payment-service,INFO,Cache hit
+2026-12-12T09:13:15Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:13:15Z,payment-service,INFO,Cache hit
+2026-12-12T09:13:16Z,payment-service,INFO,Job finished
+2026-12-12T09:13:17Z,authentication-service,INFO,Request completed
+2026-12-12T09:13:19Z,inventory-service,INFO,Job finished
+2026-12-12T09:13:22Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:13:23Z,inventory-service,INFO,Cache hit
+2026-12-12T09:13:25Z,inventory-service,WARNING,Slow response from dependency
+2026-12-12T09:13:28Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:13:28Z,user-service,INFO,Health check passed
+2026-12-12T09:13:35Z,authentication-service,INFO,Job finished
+2026-12-12T09:13:37Z,user-service,INFO,Cache hit
+2026-12-12T09:13:37Z,user-service,WARNING,Retrying request
+2026-12-12T09:13:39Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:13:39Z,payment-service,INFO,Cache hit
+2026-12-12T09:13:40Z,user-service,INFO,Request completed
+2026-12-12T09:13:41Z,authentication-service,INFO,Job finished
+2026-12-12T09:13:42Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:13:45Z,authentication-service,INFO,Cache hit
+2026-12-12T09:13:45Z,inventory-service,INFO,Job finished
+2026-12-12T09:13:45Z,payment-service,INFO,Health check passed
+2026-12-12T09:13:45Z,payment-service,INFO,Health check passed
+2026-12-12T09:13:46Z,user-service,INFO,Job finished
+2026-12-12T09:13:47Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:13:48Z,inventory-service,INFO,Health check passed
+2026-12-12T09:13:52Z,authentication-service,INFO,Job finished
+2026-12-12T09:13:54Z,payment-service,WARNING,Retrying request
+2026-12-12T09:13:55Z,user-service,INFO,Session refreshed
+2026-12-12T09:13:57Z,inventory-service,INFO,Health check passed
+2026-12-12T09:13:58Z,user-service,ERROR,Profile update failed
+2026-12-12T09:13:59Z,user-service,ERROR,Profile update failed
+2026-12-12T09:14:02Z,authentication-service,INFO,Request completed
+2026-12-12T09:14:03Z,authentication-service,INFO,Health check passed
+2026-12-12T09:14:06Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:14:06Z,payment-service,INFO,Job finished
+2026-12-12T09:14:07Z,payment-service,INFO,Request completed
+2026-12-12T09:14:07Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:14:10Z,inventory-service,WARNING,Retrying request
+2026-12-12T09:14:11Z,authentication-service,INFO,Request completed
+2026-12-12T09:14:11Z,payment-service,INFO,Cache hit
+2026-12-12T09:14:12Z,inventory-service,INFO,Request completed
+2026-12-12T09:14:13Z,user-service,INFO,Cache hit
+2026-12-12T09:14:14Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:14:14Z,payment-service,INFO,Job finished
+2026-12-12T09:14:16Z,user-service,INFO,Health check passed
+2026-12-12T09:14:18Z,inventory-service,INFO,Request completed
+2026-12-12T09:14:21Z,user-service,INFO,Health check passed
+2026-12-12T09:14:25Z,inventory-service,INFO,Cache hit
+2026-12-12T09:14:25Z,payment-service,WARNING,Retrying request
+2026-12-12T09:14:28Z,user-service,INFO,Cache hit
+2026-12-12T09:14:31Z,authentication-service,INFO,Request completed
+2026-12-12T09:14:31Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:14:31Z,user-service,INFO,Session refreshed
+2026-12-12T09:14:37Z,inventory-service,INFO,Request completed
+2026-12-12T09:14:37Z,user-service,WARNING,Retrying request
+2026-12-12T09:14:38Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:14:39Z,payment-service,INFO,Health check passed
+2026-12-12T09:14:44Z,payment-service,INFO,Request completed
+2026-12-12T09:14:45Z,user-service,INFO,Health check passed
+2026-12-12T09:14:51Z,authentication-service,WARNING,Retrying request
+2026-12-12T09:14:54Z,inventory-service,INFO,Health check passed
+2026-12-12T09:14:56Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:14:58Z,inventory-service,INFO,Request completed
+2026-12-12T09:14:59Z,authentication-service,INFO,Health check passed
+2026-12-12T09:15:00Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:15:01Z,payment-service,INFO,Job finished
+2026-12-12T09:15:02Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:15:03Z,user-service,INFO,Cache hit
+2026-12-12T09:15:04Z,inventory-service,WARNING,Connection pool above 80%
+2026-12-12T09:15:05Z,authentication-service,INFO,Request completed
+2026-12-12T09:15:05Z,payment-service,INFO,Job finished
+2026-12-12T09:15:08Z,authentication-service,INFO,Health check passed
+2026-12-12T09:15:08Z,payment-service,INFO,Session refreshed
+2026-12-12T09:15:11Z,user-service,WARNING,Connection pool above 80%
+2026-12-12T09:15:12Z,payment-service,INFO,Request completed
+2026-12-12T09:15:15Z,user-service,INFO,Health check passed
+2026-12-12T09:15:17Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:15:17Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:15:19Z,authentication-service,INFO,Job finished
+2026-12-12T09:15:22Z,user-service,ERROR,Profile update failed
+2026-12-12T09:15:27Z,inventory-service,INFO,Job finished
+2026-12-12T09:15:29Z,authentication-service,INFO,Request completed
+2026-12-12T09:15:31Z,payment-service,INFO,Health check passed
+2026-12-12T09:15:34Z,inventory-service,INFO,Job finished
+2026-12-12T09:15:37Z,user-service,INFO,Cache hit
+2026-12-12T09:15:37Z,user-service,INFO,Session refreshed
+2026-12-12T09:15:40Z,payment-service,INFO,Request completed
+2026-12-12T09:15:41Z,authentication-service,INFO,Cache hit
+2026-12-12T09:15:42Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:15:45Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:15:45Z,inventory-service,INFO,Cache hit
+2026-12-12T09:15:47Z,payment-service,WARNING,Slow response from dependency
+2026-12-12T09:15:50Z,user-service,INFO,Session refreshed
+2026-12-12T09:15:53Z,authentication-service,INFO,Health check passed
+2026-12-12T09:15:56Z,inventory-service,INFO,Job finished
+2026-12-12T09:15:57Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:15:58Z,inventory-service,INFO,Request completed
+2026-12-12T09:15:59Z,user-service,INFO,Session refreshed
+2026-12-12T09:16:02Z,authentication-service,INFO,Health check passed
+2026-12-12T09:16:02Z,payment-service,INFO,Cache hit
+2026-12-12T09:16:02Z,user-service,INFO,Cache hit
+2026-12-12T09:16:03Z,authentication-service,INFO,Request completed
+2026-12-12T09:16:03Z,user-service,INFO,Session refreshed
+2026-12-12T09:16:05Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:16:08Z,payment-service,INFO,Request completed
+2026-12-12T09:16:08Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:16:16Z,user-service,INFO,Session refreshed
+2026-12-12T09:16:20Z,user-service,WARNING,Retrying request
+2026-12-12T09:16:21Z,inventory-service,INFO,Request completed
+2026-12-12T09:16:21Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:16:24Z,user-service,INFO,Job finished
+2026-12-12T09:16:25Z,inventory-service,INFO,Cache hit
+2026-12-12T09:16:25Z,payment-service,WARNING,Slow response from dependency
+2026-12-12T09:16:27Z,authentication-service,INFO,Request completed
+2026-12-12T09:16:28Z,payment-service,INFO,Job finished
+2026-12-12T09:16:32Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:16:34Z,payment-service,INFO,Job finished
+2026-12-12T09:16:37Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:16:40Z,authentication-service,INFO,Health check passed
+2026-12-12T09:16:42Z,payment-service,INFO,Session refreshed
+2026-12-12T09:16:46Z,user-service,INFO,Request completed
+2026-12-12T09:16:47Z,user-service,ERROR,Profile update failed
+2026-12-12T09:16:48Z,payment-service,ERROR,Payment gateway timeout
+2026-12-12T09:16:50Z,inventory-service,INFO,Request completed
+2026-12-12T09:16:54Z,authentication-service,INFO,Job finished
+2026-12-12T09:16:54Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:16:55Z,user-service,INFO,Request completed
+2026-12-12T09:16:57Z,inventory-service,WARNING,Slow response from dependency
+2026-12-12T09:16:57Z,payment-service,INFO,Session refreshed
+2026-12-12T09:16:58Z,authentication-service,ERROR,Token validation failed
+2026-12-12T09:16:59Z,inventory-service,INFO,Cache hit
+2026-12-12T09:17:03Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:17:05Z,inventory-service,INFO,Cache hit
+2026-12-12T09:17:09Z,user-service,INFO,Session refreshed
+2026-12-12T09:17:10Z,authentication-service,INFO,Job finished
+2026-12-12T09:17:12Z,authentication-service,INFO,Job finished
+2026-12-12T09:17:18Z,authentication-service,INFO,Health check passed
+2026-12-12T09:17:19Z,payment-service,ERROR,Payment gateway timeout
+2026-12-12T09:17:19Z,payment-service,INFO,Job finished
+2026-12-12T09:17:20Z,payment-service,ERROR,Payment gateway timeout
+2026-12-12T09:17:20Z,payment-service,INFO,Health check passed
+2026-12-12T09:17:20Z,user-service,INFO,Job finished
+2026-12-12T09:17:20Z,user-service,INFO,Session refreshed
+2026-12-12T09:17:20Z,user-service,WARNING,Connection pool above 80%
+2026-12-12T09:17:23Z,authentication-service,WARNING,Connection pool above 80%
+2026-12-12T09:17:24Z,authentication-service,ERROR,Token validation failed
+2026-12-12T09:17:26Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:17:34Z,payment-service,INFO,Session refreshed
+2026-12-12T09:17:36Z,user-service,ERROR,Profile update failed
+2026-12-12T09:17:37Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:17:41Z,payment-service,INFO,Cache hit
+2026-12-12T09:17:46Z,user-service,INFO,Job finished
+2026-12-12T09:17:47Z,authentication-service,INFO,Cache hit
+2026-12-12T09:17:50Z,user-service,INFO,Request completed
+2026-12-12T09:17:51Z,inventory-service,WARNING,Connection pool above 80%
+2026-12-12T09:17:51Z,payment-service,INFO,Request completed
+2026-12-12T09:17:52Z,inventory-service,INFO,Request completed
+2026-12-12T09:17:52Z,payment-service,INFO,Session refreshed
+2026-12-12T09:17:53Z,authentication-service,INFO,Request completed
+2026-12-12T09:17:56Z,inventory-service,INFO,Cache hit
+2026-12-12T09:17:57Z,authentication-service,INFO,Cache hit
+2026-12-12T09:17:58Z,user-service,INFO,Session refreshed
+2026-12-12T09:17:59Z,inventory-service,INFO,Cache hit
+2026-12-12T09:17:59Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:18:04Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:18:04Z,user-service,INFO,Job finished
+2026-12-12T09:18:05Z,user-service,INFO,Request completed
+2026-12-12T09:18:07Z,payment-service,INFO,Request completed
+2026-12-12T09:18:08Z,payment-service,INFO,Job finished
+2026-12-12T09:18:11Z,payment-service,INFO,Health check passed
+2026-12-12T09:18:12Z,inventory-service,INFO,Job finished
+2026-12-12T09:18:14Z,inventory-service,INFO,Cache hit
+2026-12-12T09:18:18Z,inventory-service,INFO,Job finished
+2026-12-12T09:18:19Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:18:21Z,authentication-service,CRITICAL,Signing key unavailable
+2026-12-12T09:18:23Z,authentication-service,INFO,Cache hit
+2026-12-12T09:18:23Z,authentication-service,INFO,Health check passed
+2026-12-12T09:18:25Z,authentication-service,INFO,Job finished
+2026-12-12T09:18:26Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:18:29Z,authentication-service,WARNING,Slow response from dependency
+2026-12-12T09:18:31Z,inventory-service,ERROR,Reservation write conflict
+2026-12-12T09:18:33Z,user-service,INFO,Job finished
+2026-12-12T09:18:36Z,payment-service,INFO,Job finished
+2026-12-12T09:18:36Z,user-service,INFO,Request completed
+2026-12-12T09:18:38Z,authentication-service,ERROR,Identity store timeout
+2026-12-12T09:18:38Z,inventory-service,WARNING,Retrying request
+2026-12-12T09:18:40Z,user-service,INFO,Request completed
+2026-12-12T09:18:41Z,authentication-service,INFO,Job finished
+2026-12-12T09:18:41Z,user-service,INFO,Session refreshed
+2026-12-12T09:18:45Z,inventory-service,INFO,Health check passed
+2026-12-12T09:18:46Z,payment-service,ERROR,Payment gateway timeout
+2026-12-12T09:18:49Z,payment-service,INFO,Session refreshed
+2026-12-12T09:18:51Z,authentication-service,INFO,Request completed
+2026-12-12T09:18:51Z,inventory-service,INFO,Health check passed
+2026-12-12T09:18:54Z,user-service,WARNING,Slow response from dependency
+2026-12-12T09:18:55Z,inventory-service,CRITICAL,Inventory database unreachable
+2026-12-12T09:18:57Z,inventory-service,INFO,Request completed
+2026-12-12T09:18:58Z,payment-service,INFO,Health check passed
+2026-12-12T09:19:00Z,authentication-service,INFO,Health check passed
+2026-12-12T09:19:00Z,inventory-service,INFO,Health check passed
+2026-12-12T09:19:00Z,payment-service,INFO,Cache hit
+2026-12-12T09:19:02Z,inventory-service,ERROR,Stock sync failed
+2026-12-12T09:19:02Z,payment-service,INFO,Cache hit
+2026-12-12T09:19:12Z,authentication-service,INFO,Job finished
+2026-12-12T09:19:12Z,payment-service,INFO,Job finished
+2026-12-12T09:19:16Z,authentication-service,INFO,Cache hit
+2026-12-12T09:19:16Z,inventory-service,INFO,Cache hit
+2026-12-12T09:19:19Z,payment-service,WARNING,Connection pool above 80%
+2026-12-12T09:19:19Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:19:22Z,payment-service,INFO,Job finished
+2026-12-12T09:19:26Z,authentication-service,INFO,Session refreshed
+2026-12-12T09:19:26Z,user-service,INFO,Job finished
+2026-12-12T09:19:27Z,inventory-service,INFO,Job finished
+2026-12-12T09:19:29Z,payment-service,INFO,Request completed
+2026-12-12T09:19:33Z,user-service,INFO,Session refreshed
+2026-12-12T09:19:34Z,authentication-service,ERROR,Token validation failed
+2026-12-12T09:19:34Z,user-service,INFO,Request completed
+2026-12-12T09:19:36Z,inventory-service,WARNING,Slow response from dependency
+2026-12-12T09:19:37Z,user-service,ERROR,User lookup query timeout
+2026-12-12T09:19:38Z,user-service,INFO,Session refreshed
+2026-12-12T09:19:40Z,inventory-service,INFO,Session refreshed
+2026-12-12T09:19:40Z,user-service,WARNING,Connection pool above 80%
+2026-12-12T09:19:42Z,inventory-service,INFO,Job finished
+2026-12-12T09:19:44Z,payment-service,ERROR,Card authorization request failed
+2026-12-12T09:19:47Z,authentication-service,WARNING,Retrying request
+2026-12-12T09:19:47Z,inventory-service,INFO,Cache hit
+2026-12-12T09:19:52Z,authentication-service,INFO,Health check passed
+2026-12-12T09:19:52Z,user-service,INFO,Job finished
+2026-12-12T09:19:53Z,authentication-service,INFO,Cache hit
+2026-12-12T09:19:54Z,payment-service,INFO,Cache hit
+2026-12-12T09:19:59Z,user-service,INFO,Request completed

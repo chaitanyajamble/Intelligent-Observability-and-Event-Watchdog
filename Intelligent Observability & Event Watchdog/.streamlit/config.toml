@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#0b0b0b"
+secondaryBackgroundColor = "#191919"
+textColor = "#efefef"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[client]
+toolbarMode = "minimal"
+
+# Keep everything local: no first-run email prompt, no public-IP lookup at startup.
+[server]
+showEmailPrompt = false
+address = "localhost"
